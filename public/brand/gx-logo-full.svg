@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-28 0 1008 300" role="img" aria-labelledby="title desc">
+  <title id="title">GX Consultoria em Sistemas</title>
+  <desc id="desc">Logo da GX com monograma gx, tres pontos coloridos abaixo e texto consultoria em sistemas.</desc>
+  <rect x="-28" width="1008" height="300" fill="none" />
+  <text
+    x="0"
+    y="180"
+    fill="#1455C6"
+    font-family="Poppins, 'Segoe UI', Arial, sans-serif"
+    font-size="230"
+    font-weight="700"
+    letter-spacing="-10"
+  >
+    gx
+  </text>
+  <circle cx="90" cy="272" r="21" fill="#1455C6" />
+  <circle cx="145" cy="272" r="21" fill="#3EB0E5" />
+  <circle cx="200" cy="272" r="21" fill="#1EC5B5" />
+  <text
+    x="640"
+    y="185"
+    fill="#1455C6"
+    font-family="Poppins, 'Segoe UI', Arial, sans-serif"
+    font-size="102"
+    font-weight="700"
+    text-anchor="middle"
+  >
+    consultoria
+  </text>
+  <text
+    x="640"
+    y="285"
+    fill="#1455C6"
+    font-family="Poppins, 'Segoe UI', Arial, sans-serif"
+    font-size="102"
+    font-weight="700"
+    text-anchor="middle"
+  >
+    em sistemas
+  </text>
+</svg>

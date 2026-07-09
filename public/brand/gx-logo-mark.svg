@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-28 0 648 240" role="img" aria-labelledby="title desc">
+  <title id="title">GX</title>
+  <desc id="desc">Monograma gx com tres pontos coloridos.</desc>
+  <rect x="-28" width="648" height="240" fill="none" />
+  <text
+    x="0"
+    y="176"
+    fill="#1455C6"
+    font-family="Poppins, 'Segoe UI', Arial, sans-serif"
+    font-size="230"
+    font-weight="700"
+    letter-spacing="-10"
+  >
+    gx
+  </text>
+  <circle cx="350" cy="192" r="34" fill="#1455C6" />
+  <circle cx="442" cy="192" r="34" fill="#3EB0E5" />
+  <circle cx="534" cy="192" r="34" fill="#1EC5B5" />
+</svg>
